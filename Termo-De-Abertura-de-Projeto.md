@@ -4,6 +4,8 @@
 |:------|:---|:----|:--------------|
 |1.0|23/10/2025|Vinicius Julio|Foi definido os requiso sobre o projeto a gosto do cliente|
 
+***
+
 ## Objetivo:
 
 Desenvolver uma Landing Page Profissional, com foco em divulgar o trabalho de um profissional. A pagina terá nome, tecnicas e habilidades, projetos trabalhados, experiencias e meios de contatos. Objetivo Final a fazer os usuarios desta pagina alcansarem seu empregos.
