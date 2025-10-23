@@ -1,13 +1,17 @@
 # **Bem Vindo ao Projeto Portifolio Profissonal** 
 
-|Versões|Data|Autor|Nota de Revisão|
+|Versões|Data|Autor|Descrição|
 |:------|:---|:----|:--------------|
 |1.0|23/10/2025|Vinicius Julio|Foi definido os requiso sobre o projeto a gosto do cliente|
 
 ## Objetivo:
 
-Desenvolver uma Landing Page Profissional, com foco em divulgar o trabalho de um profissional. A pagina terá nome, tecnicas e habilidades, projetos trabalhados, experiencias e meios de contatos. 
+Desenvolver uma Landing Page Profissional, com foco em divulgar o trabalho de um profissional. A pagina terá nome, tecnicas e habilidades, projetos trabalhados, experiencias e meios de contatos. Objetivo Final a fazer os usuarios desta pagina alcansarem seu empregos.
 
+## Justificativa do Projeto
 
+O Projeto foi criado para divulgar novos profissionais e tambem que já esta atuando, fazendo com que possam alcançar novos objetivos.
+
+## Descrição do Projeto e principais requisitos
 
 obs: (A palavra Profissional no titulo se refere a Profissão, e não sobre a habilidade de quem fez o portifolio. :( )
