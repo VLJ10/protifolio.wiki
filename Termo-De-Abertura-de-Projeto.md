@@ -126,11 +126,17 @@ Margem de erro = 10h
 
 
 Total Full Stack    = R$ 4000
+
 Margem de erro 20h  = R$ 400
 
-Custo com recursos humanos = R$ 4400
-Tecnologias = R$ 2500
-Contingencia = R$ 1000
-Marketing = R$ 500
+***
+Custo com recursos humanos = R$ 4400 /n
+
+Tecnologias = R$ 2500 
+
+Contingencia = R$ 1000 
+
+Marketing = R$ 500 
+
 Custo do projeto = R$ 10000
  
